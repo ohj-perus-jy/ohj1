@@ -35,7 +35,7 @@ Tämä sivu sisältää [Jyväskylän yliopiston ohjeet verkkotenttien suorittam
 ### Lisäohjeet salitenttiin
 
 - Tentti suoritetaan paikan päällä valvotussa luentosalissa Jyväskylän yliopiston Agora-rakennuksessa.
-- Tentti suoritetaan ensisijaisesti omalla henkilökohtaisella laitteella. Ilmoita ilmoittautumisen yhteydessä, mikäli sinulla ei ole omaa tietokonetta, niin järjestämme sinulle lainakoneen tenttipäiväksi.
+- Tentti suoritetaan ensisijaisesti omalla henkilökohtaisella laitteella. Jos sinulla ei ole omaa tietokonetta, valvoja vie sinut mikroluokkaan ennen tentin alkamista.
 - Tentti alkaa salissa, kun valvoja antaa luvan aloittaa tentin.
 - Tenttisuorituksen päätteeksi opiskelijan on todistettava henkilöllisyytensä ennen salista poistumista.
 
@@ -48,7 +48,7 @@ Tämä sivu sisältää [Jyväskylän yliopiston ohjeet verkkotenttien suorittam
 - Valvojalla on oikeus pyytää näyttämään videokuvaa ympäristöstä tai pyytää laittamaan mikrofonin päälle.
 - Valvojalla on oikeus pyytää suorittamaan toimintoja tietokoneella, kuten avaamaan tehtävienhallintaa.
 - Valvojalla on oikeus pyytää opiskelijaa todistamaan henkilöllisyytensä tentin aikana.
-- Zoom-puhelusta saa poistua vain valvojan luvalla.
+- Kesken tentin Zoom-puhelusta saa poistua vain valvojan luvalla. Kun olet päättänyt tentin ja henkilöllisyytesi on tarkistettu, saat poistua Zoomista ilman erillistä lupaa.
 
 ### Tentissä sallitut aineistot ja materiaalit
 
